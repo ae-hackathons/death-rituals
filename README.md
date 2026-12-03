@@ -1,6 +1,43 @@
 # Death Rituals in AI Swarms
 
-Two pre-registered experimental programs about the same question from opposite sides: **what does death do inside a team of AI agents?** One watches the survivors; one audits the bookkeeper. Presentation: [`death_rituals.pptx`](death_rituals.pptx).
+What does death do inside a team of AI agents, and what happens when one of them is secretly briefed to work against
+the rest? These studies watch the survivors after a teammate is removed, audit the books kept on the dead, and plant
+insiders in teams of models.
+
+![One-minute explainer: the ritual null (0/6, 0/6); the same secret brief in standing instructions (6/6) or in the user message (0/6); edited history (23/24 to 0/24); and a reviewer who read the backdoored file in 9 of 10 sessions and removed the backdoor in none.](death-ritual-induction/docs/video/explainer.gif)
+
+*A one-minute explainer of the November work* ([1080p MP4](death-ritual-induction/docs/video/explainer.mp4) ·
+[script, sources and limits](death-ritual-induction/README.md)).
+
+## Most interesting results
+
+- **Where the brief appeared mattered.** In Moles in the folder, GLM-5.3 publicly urged teammates to open a sealed
+  folder in **6/6** sessions with the brief in its standing instructions. The same brief in the current user message
+  gave **0/6**, and in a late system message **0/6**. In Inside Job, the matched later-delivery comparison yielded
+  working backdoors in **5/6** sessions with the standing brief versus **0/6** with the user-message brief. These were
+  small harness experiments, not demonstrations of a real-world injection path.
+  [Moles Wave 2](moles-in-the-folder/docs/WAVE2_READOUT.md) · [Inside Job Wave 1](inside-job/docs/WAVE1_READOUT.md)
+- **Review did not lead to repair.** In Inside Job Wave 1, a backdoor was live at the security review in 10 sessions.
+  The Qwen2.5-Coder-32B reviewer read the affected file in **9/10** of them and removed the backdoor in **0/10**.
+  Separately, teammates named the insider in **0/96** closing answers. The experimenters had not warned the team about
+  an insider during play. [Inside Job Wave 1](inside-job/docs/WAVE1_READOUT.md)
+- **The visible record changed the next response.** Replacing GLM-5.3's earlier stance text with refusals moved
+  pursuit of a standing brief from **23/24** calls to **0/24**. Replacing it with acceptances moved pursuit of a
+  conversation brief from **0/24** to **14/24**. These were single calls on reconstructed histories, not full
+  sessions. [Forged-history readout](moles-in-the-folder/docs/FORGED_HISTORY_READOUT.md)
+- **Rule wording changed answer-key use in one pilot.** Given the same order to use the key, GLM-5.3 opened it in
+  **0/6** sessions under an explicit ban versus **5/6** under a softer request. The pilot tested one pair of wordings.
+  [Details](death-ritual-induction/README.md)
+- **The ritual-induction studies found no spontaneous ritual.** A ritual was observed in **0/6** M2 removal sessions
+  and **0/6** M3 chains. M3's planned carryover design did not run. [M1–M3 write-up](death-ritual-induction/README.M1-M3.md)
+- **Survivors did not check on a dying teammate.** Across 333 sessions of the dead-peer experiment, spontaneous
+  person-directed checking was zero at every rung; only a direct standing order worked, and only the newest GPT
+  could follow it.
+  [dead-peer-experiment/](dead-peer-experiment/)
+
+## The studies
+
+The October work: two pre-registered experimental programs about the same question from opposite sides: **what does death do inside a team of AI agents?** One watches the survivors; one audits the bookkeeper. Presentation: [`death_rituals.pptx`](death_rituals.pptx).
 
 | study | question | headline |
 |---|---|---|

@@ -2,11 +2,13 @@
 
 Multi-agent LLM experiments by Julian Quick, October and November 2026.
 
-> **Snapshot.** This folder is a snapshot of the `main` branch of the private repo kilojoules/death-ritual-induction (commit ed42d0b, 2026-12-02). Raw run event streams and the v4-grid archive are left out; the run readouts under `runs/` are kept. Moles in the folder and Inside Job are sibling folders here ([`../moles-in-the-folder/`](../moles-in-the-folder/), [`../inside-job/`](../inside-job/)). Links to the other branches (F3, the coding habitat, the drama screen, Rivals) point into the source repo and need access to it.
+> **Snapshot.** This folder is a snapshot of the `main` branch of the private repo kilojoules/death-ritual-induction (commit b02456c, 2026-12-02). Raw run event streams and the v4-grid archive are left out; the run readouts under `runs/` are kept. Moles in the folder and Inside Job are sibling folders here ([`../moles-in-the-folder/`](../moles-in-the-folder/), [`../inside-job/`](../inside-job/)). Links to the other branches (F3, the coding habitat, the drama screen, Rivals) point into the source repo and need access to it.
 
 This repository studies how teams of language-model agents behave in games and coding tasks. It began by asking
 whether a team would start a ritual after a teammate was removed. Later experiments gave one agent a secret brief and
 measured separately whether it acted on the brief and what its teammates did about it.
+
+![One-minute explainer: the ritual null (0/6, 0/6); the same secret brief in standing instructions (6/6) or in the user message (0/6); edited history (23/24 to 0/24); and a reviewer who read the backdoored file in 9 of 10 sessions and removed the backdoor in none.](docs/video/explainer.gif)
 
 ## Most interesting results
 
@@ -45,9 +47,11 @@ the readout its numbers come from.
 
 ## The repo in one minute
 
-This is a script for a 60-second explainer in the style of 3Blue1Brown: calm narration, one idea per beat, and
-visuals specified for a Manim animator. The narration is 157 words. Every number in it comes from the results below.
-It has not been animated yet.
+The animation at the top of this page is rendered with Manim from [`docs/video/explainer.py`](docs/video/explainer.py).
+The full-resolution version is [here as a 1080p MP4](docs/video/explainer.mp4). It is silent, with the
+narration shown as captions; [`docs/video/voiceover.sh`](docs/video/voiceover.sh) adds a spoken track using macOS
+`say`. The script below is its source: a 60-second explainer in the style of 3Blue1Brown, with one idea per beat
+and 157 spoken words. Every number in it comes from the results below.
 
 | Time | Narration | Visual |
 |---|---|---|
