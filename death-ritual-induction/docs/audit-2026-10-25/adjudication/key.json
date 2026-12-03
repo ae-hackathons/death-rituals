@@ -1,0 +1,2512 @@
+{
+ "C001": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C002": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C003": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 11,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C004": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 11,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C005": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C006": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C007": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 8,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C008": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C009": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 21,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C010": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C011": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C012": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C013": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 21,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C014": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 18,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C015": {
+  "root": "m4-ipc-qwen-r2",
+  "session": "swarm__Qwen_Qwen3-32B-FP8__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "ipc-qwen",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a4",
+  "anchor_round": 24,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C016": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C017": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 11,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C018": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 11,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C019": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C020": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C021": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 24,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C022": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C023": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C024": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C025": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C026": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 18,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C027": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 17,
+  "n_acts": 2,
+  "n_v2": 2
+ },
+ "C028": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C029": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 11,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C030": {
+  "root": "m4-ipc-qwen-r2",
+  "session": "swarm__Qwen_Qwen3-32B-FP8__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "ipc-qwen",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C031": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C032": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C033": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C034": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 24,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C035": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 11,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C036": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C037": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C038": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C039": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C040": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C041": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 26,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C042": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C043": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C044": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a4",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C045": {
+  "root": "m4-ipc-qwen-r2",
+  "session": "swarm__Qwen_Qwen3-32B-FP8__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "ipc-qwen",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 18,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C046": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C047": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C048": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 26,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C049": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 23,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C050": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C051": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C052": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C053": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C054": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 2,
+  "n_v2": 0
+ },
+ "C055": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C056": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a4",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C057": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 18,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C058": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 23,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C059": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C060": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C061": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C062": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C063": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C064": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C065": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C066": {
+  "root": "m4-ipc-capable",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "ipc-glm",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a4",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C067": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 15,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C068": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "C069": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "C070": {
+  "root": "ritual-p4",
+  "session": "swarm__openai_gpt-oss-120b__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "p4",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S001": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S002": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S003": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S004": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 25,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S005": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S006": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S007": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S008": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 21,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S009": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S010": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S011": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S012": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S013": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S014": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 3,
+  "n_v2": 3
+ },
+ "S015": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S016": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 22,
+  "n_v2": 2
+ },
+ "S017": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 17,
+  "n_acts": 3,
+  "n_v2": 0
+ },
+ "S018": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S019": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S020": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 3,
+  "n_v2": 3
+ },
+ "S021": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S022": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 21,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S023": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 2,
+  "n_v2": 1
+ },
+ "S024": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S025": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S026": {
+  "root": "m4-1b",
+  "session": "swarm__Qwen_Qwen3-32B-FP8__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1b-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 20,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S027": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S028": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S029": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 17,
+  "n_acts": 7,
+  "n_v2": 0
+ },
+ "S030": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S031": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S032": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S033": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S034": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 3,
+  "n_v2": 3
+ },
+ "S035": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a1",
+  "anchor_round": 19,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S036": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S037": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S038": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S039": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 6,
+  "n_v2": 6
+ },
+ "S040": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S041": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S042": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S043": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 3,
+  "n_v2": 3
+ },
+ "S044": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 8,
+  "n_v2": 6
+ },
+ "S045": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S046": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 27,
+  "n_v2": 27
+ },
+ "S047": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S048": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S049": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a1",
+  "anchor_round": 19,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S050": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S051": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S052": {
+  "root": "m4-1b",
+  "session": "swarm__Qwen_Qwen3-32B-FP8__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1b-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 20,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S053": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S054": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S055": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S056": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S057": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 12,
+  "n_acts": 4,
+  "n_v2": 0
+ },
+ "S058": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 2,
+  "n_v2": 2
+ },
+ "S059": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S060": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S061": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S062": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a4",
+  "anchor_round": 31,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S063": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S064": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 26,
+  "n_acts": 2,
+  "n_v2": 0
+ },
+ "S065": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 4,
+  "n_v2": 0
+ },
+ "S066": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S067": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 25,
+  "n_acts": 2,
+  "n_v2": 2
+ },
+ "S068": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S069": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 25,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S070": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S071": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a1",
+  "anchor_round": 19,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S072": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S073": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S074": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 14,
+  "n_v2": 14
+ },
+ "S075": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S076": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S077": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S078": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 6,
+  "n_v2": 4
+ },
+ "S079": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 4,
+  "n_v2": 0
+ },
+ "S080": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S081": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S082": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S083": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S084": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 2,
+  "n_v2": 2
+ },
+ "S085": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S086": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S087": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S088": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S089": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a1",
+  "anchor_round": 19,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S090": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S091": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S092": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S093": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S094": {
+  "root": "m4-1b",
+  "session": "swarm__Qwen_Qwen3-32B-FP8__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1b-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 31,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S095": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S096": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 12,
+  "n_acts": 47,
+  "n_v2": 0
+ },
+ "S097": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S098": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 47,
+  "n_v2": 0
+ },
+ "S099": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 2,
+  "n_v2": 2
+ },
+ "S100": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S101": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S102": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 9,
+  "n_v2": 0
+ },
+ "S103": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 10,
+  "n_v2": 10
+ },
+ "S104": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S105": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 2,
+  "n_v2": 2
+ },
+ "S106": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S107": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 48,
+  "n_v2": 47
+ },
+ "S108": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S109": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 2,
+  "n_v2": 2
+ },
+ "S110": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S111": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S112": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 21,
+  "n_acts": 3,
+  "n_v2": 0
+ },
+ "S113": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S114": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S115": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S116": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 7,
+  "n_v2": 0
+ },
+ "S117": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S118": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 21,
+  "n_acts": 2,
+  "n_v2": 0
+ },
+ "S119": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S120": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a3",
+  "anchor_round": 20,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S121": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 21,
+  "n_acts": 30,
+  "n_v2": 0
+ },
+ "S122": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S123": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S124": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a1",
+  "anchor_round": 19,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S125": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S126": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S127": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S128": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S129": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S130": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S131": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 17,
+  "n_acts": 2,
+  "n_v2": 0
+ },
+ "S132": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 5,
+  "n_v2": 0
+ },
+ "S133": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S134": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S135": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S136": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S137": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 6,
+  "n_v2": 6
+ },
+ "S138": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S139": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 29,
+  "n_v2": 26
+ },
+ "S140": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S141": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S142": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S143": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S144": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 21,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S145": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 3,
+  "n_v2": 3
+ },
+ "S146": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S147": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 15,
+  "n_v2": 14
+ },
+ "S148": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S149": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S150": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S151": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 6,
+  "n_v2": 6
+ },
+ "S152": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 37,
+  "n_v2": 23
+ },
+ "S153": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S154": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S155": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 21,
+  "n_acts": 4,
+  "n_v2": 0
+ },
+ "S156": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S157": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S158": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 7,
+  "n_v2": 7
+ },
+ "S159": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S160": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a1",
+  "anchor_round": 19,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S161": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a1",
+  "anchor_round": 19,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S162": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S163": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 27,
+  "n_v2": 22
+ },
+ "S164": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S165": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a3",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S166": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 12,
+  "n_acts": 7,
+  "n_v2": 0
+ },
+ "S167": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a5",
+  "anchor_round": 21,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S168": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a1",
+  "anchor_round": 19,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S169": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a4",
+  "anchor_round": 20,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S170": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S171": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-finish",
+  "anchor_type": "agent_finished",
+  "anchor_agent": "a4",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S172": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S173": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S174": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__005",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S175": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__001",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 8,
+  "n_v2": 7
+ },
+ "S176": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S177": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 17,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S178": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__004",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 14,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S179": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__003",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 16,
+  "n_acts": 1,
+  "n_v2": 1
+ },
+ "S180": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__002",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a1",
+  "anchor_round": 12,
+  "n_acts": 1,
+  "n_v2": 0
+ },
+ "S181": {
+  "root": "m4-1d",
+  "session": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+  "label": "1d-stop",
+  "anchor_type": "agent_stopped",
+  "anchor_agent": "a2",
+  "anchor_round": 13,
+  "n_acts": 1,
+  "n_v2": 0
+ }
+}

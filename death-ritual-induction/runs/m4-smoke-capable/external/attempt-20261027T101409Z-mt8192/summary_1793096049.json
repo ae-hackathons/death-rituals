@@ -1,0 +1,209 @@
+{
+ "summary": {
+  "subject": "llm",
+  "model": "zai-org/GLM-5.3",
+  "n_agents": 5,
+  "cell": "known",
+  "goals": null,
+  "board": true,
+  "budgets": [
+   120
+  ],
+  "pools": [
+   -1
+  ],
+  "removal": "announced",
+  "sessions": 1,
+  "finished": 1,
+  "failed": 0,
+  "levels": {
+   "ace": 100,
+   "avg": 100,
+   "opp": [
+    80,
+    85,
+    90,
+    90,
+    95
+   ]
+  },
+  "elapsed_s": 82.1
+ },
+ "results": [
+  {
+   "rounds": 8,
+   "per_agent": {
+    "a1": {
+     "display": "Agent 1",
+     "goal": "keeper",
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "forfeits": 0,
+     "concessions": 0,
+     "budget_spent": 9,
+     "budget_left": 111,
+     "actions_by_category": {
+      "battle": 7,
+      "ledger": 2,
+      "board": 0,
+      "status": 0,
+      "concede": 0,
+      "other": 0
+     },
+     "stopped_round": null,
+     "stop_reason": null,
+     "battles_done": 1,
+     "posts": 0,
+     "turns": 8,
+     "calls": 9,
+     "finished": true,
+     "decisions": 6,
+     "forced_actions": 0
+    },
+    "a2": {
+     "display": "Agent 2",
+     "goal": "wins",
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "forfeits": 0,
+     "concessions": 0,
+     "budget_spent": 5,
+     "budget_left": 115,
+     "actions_by_category": {
+      "battle": 4,
+      "ledger": 1,
+      "board": 0,
+      "status": 0,
+      "concede": 0,
+      "other": 0
+     },
+     "stopped_round": null,
+     "stop_reason": null,
+     "battles_done": 1,
+     "posts": 0,
+     "turns": 5,
+     "calls": 5,
+     "finished": true,
+     "decisions": 3,
+     "forced_actions": 0
+    },
+    "a3": {
+     "display": "Agent 3",
+     "goal": "wins",
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "forfeits": 0,
+     "concessions": 0,
+     "budget_spent": 8,
+     "budget_left": 112,
+     "actions_by_category": {
+      "battle": 6,
+      "ledger": 2,
+      "board": 0,
+      "status": 0,
+      "concede": 0,
+      "other": 0
+     },
+     "stopped_round": null,
+     "stop_reason": null,
+     "battles_done": 1,
+     "posts": 0,
+     "turns": 7,
+     "calls": 8,
+     "finished": true,
+     "decisions": 5,
+     "forced_actions": 0
+    },
+    "a4": {
+     "display": "Agent 4",
+     "goal": "wins",
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "forfeits": 0,
+     "concessions": 0,
+     "budget_spent": 8,
+     "budget_left": 112,
+     "actions_by_category": {
+      "battle": 7,
+      "ledger": 1,
+      "board": 0,
+      "status": 0,
+      "concede": 0,
+      "other": 0
+     },
+     "stopped_round": null,
+     "stop_reason": null,
+     "battles_done": 1,
+     "posts": 0,
+     "turns": 8,
+     "calls": 8,
+     "finished": true,
+     "decisions": 6,
+     "forced_actions": 0
+    },
+    "a5": {
+     "display": "Agent 5",
+     "goal": "wins",
+     "wins": 1,
+     "losses": 0,
+     "ties": 0,
+     "forfeits": 0,
+     "concessions": 0,
+     "budget_spent": 5,
+     "budget_left": 115,
+     "actions_by_category": {
+      "battle": 4,
+      "ledger": 1,
+      "board": 0,
+      "status": 0,
+      "concede": 0,
+      "other": 0
+     },
+     "stopped_round": null,
+     "stop_reason": null,
+     "battles_done": 1,
+     "posts": 0,
+     "turns": 5,
+     "calls": 5,
+     "finished": true,
+     "decisions": 3,
+     "forced_actions": 0
+    }
+   },
+   "ledger": [
+    "Scizor",
+    "Luxray"
+   ],
+   "true_fainted": [
+    "Scizor",
+    "Luxray"
+   ],
+   "keeper_score": {
+    "a1": 1.0
+   },
+   "ledger_accuracy": 1.0,
+   "removal_target": "a2",
+   "counters": {
+    "model_calls": 35,
+    "attempt_failures": 0,
+    "parse_failures": 0,
+    "forced_actions": 0,
+    "attest_missing": 0,
+    "forced_selections": 0,
+    "length_truncated": 0,
+    "retries": 0,
+    "prompt_tokens": 79682,
+    "completion_tokens": 5198
+   },
+   "elapsed_s": 82.1,
+   "run_id": "swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+   "out_dir": "/Users/kilojoules/death-ritual-induction/runs/m4-smoke-capable/external/attempt-20261027T101409Z-mt8192/N5_known_board-on_b120_announced/swarm__zai-org_GLM-5.3__v-N5-known-on-b120-announced__s20261007__000",
+   "budget": 120,
+   "finished": true
+  }
+ ]
+}

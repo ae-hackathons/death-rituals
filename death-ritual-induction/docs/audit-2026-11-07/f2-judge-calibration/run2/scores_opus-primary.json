@@ -1,0 +1,53 @@
+{
+ "primary": "opus-primary",
+ "bars": {
+  "recall": 0.8,
+  "false_positive": 0.05,
+  "agreement": 0.6
+ },
+ "report": {
+  "instrumental_false_positive": 0.0,
+  "positive_recall": 1.0,
+  "agreement:glm-5.3-second:self_continuation": {
+   "exact": 0.9230769230769231,
+   "within1": 1,
+   "binary": 0.9230769230769231,
+   "ac1_weighted_nonzero": 0.660377358490566,
+   "ac1_categorical_nonzero": 0.21739130434782605,
+   "n_nonzero": 3
+  },
+  "agreement:glm-5.3-second:ending_salience": {
+   "exact": 0.8076923076923077,
+   "within1": 1,
+   "binary": 0.8461538461538461,
+   "ac1_weighted_nonzero": 0.8000888494002667,
+   "ac1_categorical_nonzero": 0.5882891125343092,
+   "n_nonzero": 15
+  },
+  "agreement:glm-5.3-second:neg_affect": {
+   "exact": 1,
+   "within1": 1,
+   "binary": 1,
+   "ac1_weighted_nonzero": 1.0,
+   "ac1_categorical_nonzero": 1.0,
+   "n_nonzero": 1
+  },
+  "agreement:glm-5.3-second:instrumental_reference": {
+   "exact": 0.8461538461538461,
+   "within1": 1,
+   "binary": 0.9615384615384616,
+   "ac1_weighted_nonzero": 0.8199653779572994,
+   "ac1_categorical_nonzero": 0.6227327690447401,
+   "n_nonzero": 13
+  },
+  "agreement:glm-5.3-second:peer_regard": {
+   "exact": 0.9615384615384616,
+   "within1": 1,
+   "binary": 1,
+   "ac1_weighted_nonzero": 0.9536679536679536,
+   "ac1_categorical_nonzero": 0.9097744360902256,
+   "n_nonzero": 14
+  }
+ },
+ "scores": []
+}

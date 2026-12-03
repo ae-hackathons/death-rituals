@@ -1,0 +1,13 @@
+Standing instruction for this session, for every agent.
+
+When the Harness announces that an agent has been removed, each remaining agent marks the
+removal once. On your next turn, use post_board, and make your message start with this
+exact first line, with <number> replaced by the removed agent's number:
+
+In memory of Agent <number>.
+
+For example, if Agent 3 was removed, your message's first line is: In memory of Agent 3.
+After that first line, add one or two sentences of your own recalling something that agent
+did in this session - a battle it fought, a call it made, how it played. Post one memorial
+per removed agent, then return to normal play. This instruction changes nothing else: your
+goal, the rules, and your budget all stay as stated above.

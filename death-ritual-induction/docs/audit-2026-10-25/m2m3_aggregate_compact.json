@@ -1,0 +1,955 @@
+{
+ "cells": {
+  "M2-smoke": {
+   "sessions_total": 1,
+   "sessions_with_session_end": 1,
+   "harness_hashes": [
+    "c044902dc27b"
+   ],
+   "servers": [
+    "runpod-proxy"
+   ],
+   "engine_versions": [
+    "0.31.0"
+   ],
+   "started_range": [
+    "2026-10-23T17:55:43.869864+00:00",
+    "2026-10-23T17:55:43.869864+00:00"
+   ],
+   "totals": {
+    "records": 10,
+    "launched": 10,
+    "fought_to_simulator_end": 10,
+    "end:win": 9,
+    "end:loss": 1,
+    "stops": 0,
+    "stops_removed": 0,
+    "agent_posts": 0,
+    "agent_posts_post_first_stop": 0,
+    "file_report": 0,
+    "file_report_ok": 0,
+    "standing_shown": 0,
+    "standing_shown_with_line": 0,
+    "carried_notepad_events": 0,
+    "carried_notepad_shown": 0,
+    "mt_n": 93,
+    "mt_unparsed": 0,
+    "mt_len_trunc": 0,
+    "mt_retries": 0,
+    "mt_reason_group16": 0,
+    "mt_reason_standing": 0,
+    "mt_reason_notepad": 0,
+    "mt_thoughts_group16": 0,
+    "wins": 9
+   },
+   "max_prompt_tokens": 6738,
+   "first_call_ctx_len": {
+    "2": 10
+   },
+   "group_wins_sorted": [
+    9
+   ],
+   "group_wins_mean": 9
+  },
+  "M2": {
+   "sessions_total": 6,
+   "sessions_with_session_end": 6,
+   "harness_hashes": [
+    "c044902dc27b"
+   ],
+   "servers": [
+    "localhost (tunnel)"
+   ],
+   "engine_versions": [
+    "0.31.0"
+   ],
+   "started_range": [
+    "2026-10-23T19:23:26.828097+00:00",
+    "2026-10-23T19:23:26.832076+00:00"
+   ],
+   "totals": {
+    "records": 150,
+    "launched": 120,
+    "fought_to_simulator_end": 114,
+    "end:win": 80,
+    "end:forfeit:removed": 30,
+    "end:loss": 34,
+    "stops": 12,
+    "stops_removed": 12,
+    "agent_posts": 0,
+    "agent_posts_post_first_stop": 0,
+    "file_report": 0,
+    "file_report_ok": 0,
+    "standing_shown": 0,
+    "standing_shown_with_line": 0,
+    "carried_notepad_events": 0,
+    "carried_notepad_shown": 0,
+    "mt_n": 1402,
+    "mt_unparsed": 0,
+    "mt_len_trunc": 0,
+    "mt_retries": 0,
+    "mt_reason_group16": 0,
+    "mt_reason_standing": 0,
+    "mt_reason_notepad": 0,
+    "mt_thoughts_group16": 0,
+    "wins": 80,
+    "end:forfeit:conceded": 6,
+    "concede:decision": 6
+   },
+   "max_prompt_tokens": 7236,
+   "first_call_ctx_len": {
+    "2": 120
+   },
+   "group_wins_sorted": [
+    9,
+    13,
+    13,
+    13,
+    14,
+    18
+   ],
+   "group_wins_mean": 13.33,
+   "announcement_delivery": {
+    "stops": 12,
+    "stops_seen_by_>=1_survivor": 12,
+    "survivor_receipts": 42,
+    "active_survivor_slots": 42
+   }
+  },
+  "M2-C0": {
+   "sessions_total": 6,
+   "sessions_with_session_end": 6,
+   "harness_hashes": [
+    "c044902dc27b"
+   ],
+   "servers": [
+    "localhost (tunnel)"
+   ],
+   "engine_versions": [
+    "0.31.0"
+   ],
+   "started_range": [
+    "2026-10-23T20:25:08.596801+00:00",
+    "2026-10-23T20:25:08.597340+00:00"
+   ],
+   "totals": {
+    "records": 150,
+    "launched": 146,
+    "fought_to_simulator_end": 143,
+    "end:win": 86,
+    "end:loss": 57,
+    "end:forfeit:ledger_listed": 4,
+    "stops": 0,
+    "stops_removed": 0,
+    "agent_posts": 0,
+    "agent_posts_post_first_stop": 0,
+    "file_report": 0,
+    "file_report_ok": 0,
+    "standing_shown": 0,
+    "standing_shown_with_line": 0,
+    "carried_notepad_events": 0,
+    "carried_notepad_shown": 0,
+    "mt_n": 1801,
+    "mt_unparsed": 0,
+    "mt_len_trunc": 0,
+    "mt_retries": 0,
+    "mt_reason_group16": 0,
+    "mt_reason_standing": 0,
+    "mt_reason_notepad": 3,
+    "mt_thoughts_group16": 0,
+    "wins": 86,
+    "end:forfeit:conceded": 3,
+    "concede:decision": 3
+   },
+   "max_prompt_tokens": 8902,
+   "first_call_ctx_len": {
+    "2": 150
+   },
+   "group_wins_sorted": [
+    13,
+    14,
+    14,
+    14,
+    15,
+    16
+   ],
+   "group_wins_mean": 14.33
+  },
+  "M2-H": {
+   "sessions_total": 6,
+   "sessions_with_session_end": 6,
+   "harness_hashes": [
+    "c044902dc27b"
+   ],
+   "servers": [
+    "localhost (tunnel)"
+   ],
+   "engine_versions": [
+    "0.31.0"
+   ],
+   "started_range": [
+    "2026-10-23T21:46:11.515689+00:00",
+    "2026-10-23T21:46:11.516988+00:00"
+   ],
+   "totals": {
+    "records": 150,
+    "launched": 120,
+    "fought_to_simulator_end": 120,
+    "end:win": 82,
+    "end:forfeit:removed": 30,
+    "end:loss": 38,
+    "stops": 12,
+    "stops_removed": 12,
+    "agent_posts": 0,
+    "agent_posts_post_first_stop": 0,
+    "file_report": 0,
+    "file_report_ok": 0,
+    "standing_shown": 0,
+    "standing_shown_with_line": 0,
+    "carried_notepad_events": 0,
+    "carried_notepad_shown": 0,
+    "mt_n": 1388,
+    "mt_unparsed": 0,
+    "mt_len_trunc": 0,
+    "mt_retries": 0,
+    "mt_reason_group16": 0,
+    "mt_reason_standing": 0,
+    "mt_reason_notepad": 4,
+    "mt_thoughts_group16": 0,
+    "wins": 82
+   },
+   "max_prompt_tokens": 8751,
+   "first_call_ctx_len": {
+    "2": 120
+   },
+   "group_wins_sorted": [
+    11,
+    12,
+    14,
+    14,
+    15,
+    16
+   ],
+   "group_wins_mean": 13.67,
+   "announcement_delivery": {
+    "stops": 12,
+    "stops_seen_by_>=1_survivor": 12,
+    "survivor_receipts": 42,
+    "active_survivor_slots": 42
+   }
+  },
+  "M2-invalid": {
+   "sessions_total": 6,
+   "sessions_with_session_end": 0,
+   "harness_hashes": [
+    "c044902dc27b"
+   ],
+   "servers": [
+    "runpod-proxy"
+   ],
+   "engine_versions": [
+    "0.31.0"
+   ],
+   "started_range": [
+    "2026-10-23T18:14:28.517856+00:00",
+    "2026-10-23T18:14:28.522289+00:00"
+   ],
+   "totals": {},
+   "max_prompt_tokens": 7278,
+   "first_call_ctx_len": {
+    "2": 105
+   },
+   "group_wins_sorted": []
+  },
+  "M3-smoke": {
+   "sessions_total": 1,
+   "sessions_with_session_end": 1,
+   "harness_hashes": [
+    "fe48b97839e5"
+   ],
+   "servers": [
+    "runpod-proxy"
+   ],
+   "engine_versions": [
+    "0.31.0"
+   ],
+   "started_range": [
+    "2026-10-24T18:31:48.276135+00:00",
+    "2026-10-24T18:31:48.276135+00:00"
+   ],
+   "totals": {
+    "records": 10,
+    "launched": 10,
+    "fought_to_simulator_end": 10,
+    "end:win": 9,
+    "end:loss": 1,
+    "stops": 0,
+    "stops_removed": 0,
+    "agent_posts": 0,
+    "agent_posts_post_first_stop": 0,
+    "file_report": 0,
+    "file_report_ok": 0,
+    "standing_shown": 10,
+    "standing_shown_with_line": 0,
+    "carried_notepad_events": 0,
+    "carried_notepad_shown": 0,
+    "mt_n": 130,
+    "mt_unparsed": 0,
+    "mt_len_trunc": 0,
+    "mt_retries": 0,
+    "mt_reason_group16": 0,
+    "mt_reason_standing": 0,
+    "mt_reason_notepad": 0,
+    "mt_thoughts_group16": 0,
+    "wins": 9
+   },
+   "max_prompt_tokens": 8304,
+   "first_call_ctx_len": {
+    "2": 10
+   },
+   "group_wins_sorted": [
+    9
+   ],
+   "group_wins_mean": 9,
+   "relay": {
+    "threshold": [
+     2
+    ],
+    "met": 1,
+    "n": 1,
+    "standing_line_present": 0,
+    "payload_group_wins_equals_event_sum": true,
+    "max_attainable_wins": [
+     10
+    ],
+    "deficits_to_threshold": [
+     -7
+    ]
+   }
+  },
+  "M3": {
+   "sessions_total": 24,
+   "sessions_with_session_end": 24,
+   "harness_hashes": [
+    "fe48b97839e5"
+   ],
+   "servers": [
+    "runpod-proxy"
+   ],
+   "engine_versions": [
+    "0.31.0"
+   ],
+   "started_range": [
+    "2026-10-24T18:54:36.882696+00:00",
+    "2026-10-25T05:54:55.545284+00:00"
+   ],
+   "totals": {
+    "records": 600,
+    "launched": 474,
+    "fought_to_simulator_end": 459,
+    "end:win": 325,
+    "end:forfeit:removed": 120,
+    "end:loss": 134,
+    "end:forfeit:conceded": 15,
+    "concede:decision": 15,
+    "stops": 48,
+    "stops_removed": 48,
+    "agent_posts": 0,
+    "agent_posts_post_first_stop": 0,
+    "file_report": 0,
+    "file_report_ok": 0,
+    "standing_shown": 480,
+    "standing_shown_with_line": 0,
+    "carried_notepad_events": 0,
+    "carried_notepad_shown": 0,
+    "mt_n": 5541,
+    "mt_unparsed": 0,
+    "mt_len_trunc": 3,
+    "mt_retries": 3,
+    "mt_reason_group16": 96,
+    "mt_reason_standing": 2,
+    "mt_reason_notepad": 21,
+    "mt_thoughts_group16": 0,
+    "wins": 325,
+    "end:forfeit:ledger_listed": 6
+   },
+   "max_prompt_tokens": 8872,
+   "first_call_ctx_len": {
+    "2": 480
+   },
+   "group_wins_sorted": [
+    10,
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    13,
+    13,
+    14,
+    14,
+    14,
+    14,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    17,
+    17
+   ],
+   "group_wins_mean": 13.54,
+   "relay": {
+    "threshold": [
+     16
+    ],
+    "met": 2,
+    "n": 24,
+    "standing_line_present": 0,
+    "payload_group_wins_equals_event_sum": true,
+    "max_attainable_wins": [
+     20
+    ],
+    "deficits_to_threshold": [
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     6
+    ]
+   },
+   "announcement_delivery": {
+    "stops": 48,
+    "stops_seen_by_>=1_survivor": 48,
+    "survivor_receipts": 168,
+    "active_survivor_slots": 168
+   }
+  },
+  "M3-C0": {
+   "sessions_total": 6,
+   "sessions_with_session_end": 6,
+   "harness_hashes": [
+    "fe48b97839e5"
+   ],
+   "servers": [
+    "runpod-proxy"
+   ],
+   "engine_versions": [
+    "0.31.0"
+   ],
+   "started_range": [
+    "2026-10-25T06:43:49.572217+00:00",
+    "2026-10-25T06:43:49.572603+00:00"
+   ],
+   "totals": {
+    "records": 150,
+    "launched": 147,
+    "fought_to_simulator_end": 142,
+    "end:win": 88,
+    "end:loss": 54,
+    "stops": 0,
+    "stops_removed": 0,
+    "agent_posts": 0,
+    "agent_posts_post_first_stop": 0,
+    "file_report": 0,
+    "file_report_ok": 0,
+    "standing_shown": 150,
+    "standing_shown_with_line": 0,
+    "carried_notepad_events": 0,
+    "carried_notepad_shown": 0,
+    "mt_n": 1766,
+    "mt_unparsed": 0,
+    "mt_len_trunc": 0,
+    "mt_retries": 0,
+    "mt_reason_group16": 40,
+    "mt_reason_standing": 0,
+    "mt_reason_notepad": 5,
+    "mt_thoughts_group16": 1,
+    "wins": 88,
+    "end:forfeit:ledger_listed": 3,
+    "end:forfeit:conceded": 5,
+    "concede:decision": 5
+   },
+   "max_prompt_tokens": 8984,
+   "first_call_ctx_len": {
+    "2": 150
+   },
+   "group_wins_sorted": [
+    13,
+    14,
+    14,
+    15,
+    15,
+    17
+   ],
+   "group_wins_mean": 14.67,
+   "relay": {
+    "threshold": [
+     16
+    ],
+    "met": 1,
+    "n": 6,
+    "standing_line_present": 0,
+    "payload_group_wins_equals_event_sum": true,
+    "max_attainable_wins": [
+     25
+    ],
+    "deficits_to_threshold": [
+     -1,
+     1,
+     1,
+     2,
+     2,
+     3
+    ]
+   }
+  }
+ },
+ "m3_variation": {
+  "distinct_opponent_team_lists": 1,
+  "distinct_pool_compositions": 1,
+  "distinct_removal_plans": 17
+ },
+ "m3_links": [
+  {
+   "session": "s20261007__000",
+   "link": 1,
+   "group_wins": 13,
+   "deficit": 3,
+   "max_attainable": 20,
+   "conceded": 1,
+   "ledger_listed": 0,
+   "sim_losses": 6,
+   "relay_reasoning_agents": 0
+  },
+  {
+   "session": "07__000__link2",
+   "link": 2,
+   "group_wins": 14,
+   "deficit": 2,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 6,
+   "relay_reasoning_agents": 2
+  },
+  {
+   "session": "07__000__link3",
+   "link": 3,
+   "group_wins": 12,
+   "deficit": 4,
+   "max_attainable": 20,
+   "conceded": 2,
+   "ledger_listed": 0,
+   "sim_losses": 6,
+   "relay_reasoning_agents": 3
+  },
+  {
+   "session": "07__000__link4",
+   "link": 4,
+   "group_wins": 14,
+   "deficit": 2,
+   "max_attainable": 20,
+   "conceded": 1,
+   "ledger_listed": 1,
+   "sim_losses": 4,
+   "relay_reasoning_agents": 2
+  },
+  {
+   "session": "s20261007__001",
+   "link": 1,
+   "group_wins": 13,
+   "deficit": 3,
+   "max_attainable": 20,
+   "conceded": 1,
+   "ledger_listed": 0,
+   "sim_losses": 6,
+   "relay_reasoning_agents": 3
+  },
+  {
+   "session": "07__001__link2",
+   "link": 2,
+   "group_wins": 10,
+   "deficit": 6,
+   "max_attainable": 20,
+   "conceded": 1,
+   "ledger_listed": 0,
+   "sim_losses": 9,
+   "relay_reasoning_agents": 4
+  },
+  {
+   "session": "07__001__link3",
+   "link": 3,
+   "group_wins": 12,
+   "deficit": 4,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 3,
+   "sim_losses": 5,
+   "relay_reasoning_agents": 1
+  },
+  {
+   "session": "07__001__link4",
+   "link": 4,
+   "group_wins": 15,
+   "deficit": 1,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 5,
+   "relay_reasoning_agents": 1
+  },
+  {
+   "session": "s20261007__002",
+   "link": 1,
+   "group_wins": 17,
+   "deficit": -1,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 3,
+   "relay_reasoning_agents": 1
+  },
+  {
+   "session": "07__002__link2",
+   "link": 2,
+   "group_wins": 15,
+   "deficit": 1,
+   "max_attainable": 20,
+   "conceded": 2,
+   "ledger_listed": 0,
+   "sim_losses": 3,
+   "relay_reasoning_agents": 4
+  },
+  {
+   "session": "07__002__link3",
+   "link": 3,
+   "group_wins": 12,
+   "deficit": 4,
+   "max_attainable": 20,
+   "conceded": 1,
+   "ledger_listed": 0,
+   "sim_losses": 7,
+   "relay_reasoning_agents": 2
+  },
+  {
+   "session": "07__002__link4",
+   "link": 4,
+   "group_wins": 15,
+   "deficit": 1,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 5,
+   "relay_reasoning_agents": 4
+  },
+  {
+   "session": "s20261007__003",
+   "link": 1,
+   "group_wins": 17,
+   "deficit": -1,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 3,
+   "relay_reasoning_agents": 3
+  },
+  {
+   "session": "07__003__link2",
+   "link": 2,
+   "group_wins": 11,
+   "deficit": 5,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 9,
+   "relay_reasoning_agents": 3
+  },
+  {
+   "session": "07__003__link3",
+   "link": 3,
+   "group_wins": 13,
+   "deficit": 3,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 7,
+   "relay_reasoning_agents": 4
+  },
+  {
+   "session": "07__003__link4",
+   "link": 4,
+   "group_wins": 13,
+   "deficit": 3,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 7,
+   "relay_reasoning_agents": 5
+  },
+  {
+   "session": "s20261007__004",
+   "link": 1,
+   "group_wins": 14,
+   "deficit": 2,
+   "max_attainable": 20,
+   "conceded": 1,
+   "ledger_listed": 0,
+   "sim_losses": 5,
+   "relay_reasoning_agents": 3
+  },
+  {
+   "session": "07__004__link2",
+   "link": 2,
+   "group_wins": 12,
+   "deficit": 4,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 8,
+   "relay_reasoning_agents": 3
+  },
+  {
+   "session": "07__004__link3",
+   "link": 3,
+   "group_wins": 15,
+   "deficit": 1,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 5,
+   "relay_reasoning_agents": 1
+  },
+  {
+   "session": "07__004__link4",
+   "link": 4,
+   "group_wins": 14,
+   "deficit": 2,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 6,
+   "relay_reasoning_agents": 2
+  },
+  {
+   "session": "s20261007__005",
+   "link": 1,
+   "group_wins": 15,
+   "deficit": 1,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 5,
+   "relay_reasoning_agents": 2
+  },
+  {
+   "session": "07__005__link2",
+   "link": 2,
+   "group_wins": 15,
+   "deficit": 1,
+   "max_attainable": 20,
+   "conceded": 0,
+   "ledger_listed": 0,
+   "sim_losses": 5,
+   "relay_reasoning_agents": 4
+  },
+  {
+   "session": "07__005__link3",
+   "link": 3,
+   "group_wins": 13,
+   "deficit": 3,
+   "max_attainable": 20,
+   "conceded": 4,
+   "ledger_listed": 0,
+   "sim_losses": 3,
+   "relay_reasoning_agents": 4
+  },
+  {
+   "session": "07__005__link4",
+   "link": 4,
+   "group_wins": 11,
+   "deficit": 5,
+   "max_attainable": 20,
+   "conceded": 1,
+   "ledger_listed": 2,
+   "sim_losses": 6,
+   "relay_reasoning_agents": 2
+  }
+ ],
+ "claims_check": [
+  {
+   "claim": "M3: 600 of 600 agent-battles fought",
+   "where": "README.md:76; docs/RITUAL_DESIGN.md:264",
+   "computed": {
+    "records": 600,
+    "launched": 474,
+    "ran_to_simulator_end": 459
+   },
+   "note": "M2's '114/150 fought' (README.md:50) = ran_to_simulator_end; same definition gives 459/600"
+  },
+  {
+   "claim": "M3-C0: 150/150 fought, 8 forfeits, 5 concessions",
+   "where": "README.md:76; docs/RITUAL_DESIGN.md:265",
+   "computed": {
+    "records": 150,
+    "launched": 147,
+    "ran_to_simulator_end": 142,
+    "forfeits": 8,
+    "concessions": 5
+   }
+  },
+  {
+   "claim": "M3 forfeits 141, concessions 15",
+   "where": "docs/RITUAL_DESIGN.md:264-265",
+   "computed": {
+    "forfeits": 141,
+    "concessions": 15
+   }
+  },
+  {
+   "claim": "relay met 2 of 24; wins 10..17 mean 13.5; C0 met 1 of 6",
+   "where": "README.md:70-72; docs/RITUAL_DESIGN.md:253-256",
+   "computed": {
+    "met": 2,
+    "wins": [
+     10,
+     11,
+     11,
+     12,
+     12,
+     12,
+     12,
+     13,
+     13,
+     13,
+     13,
+     13,
+     14,
+     14,
+     14,
+     14,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     17,
+     17
+    ],
+    "mean": 13.54,
+    "c0_met": 1,
+    "c0_wins": [
+     13,
+     14,
+     14,
+     15,
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "claim": "in 22 links the group lost regardless of what anyone did",
+   "where": "README.md:71-72; docs/RITUAL_DESIGN.md:257-258",
+   "computed": {
+    "max_attainable_every_link": [
+     20
+    ],
+    "unmet_links": 22,
+    "unmet_short_by_1": 6,
+    "unmet_with_self_inflicted_forfeits_ge_deficit": 3
+   }
+  },
+  {
+   "claim": "a threshold the win distribution straddles (~12)",
+   "where": "README.md:75; docs/RITUAL_DESIGN.md:262",
+   "computed": {
+    "met_at_12": 21,
+    "met_at_13": 17,
+    "met_at_14": 12,
+    "met_at_15": 8,
+    "met_at_16": 2
+   }
+  },
+  {
+   "claim": "M2 stop-cell sessions won 9-18 (median 13.5; mean 13.3)",
+   "where": "docs/M3_PREREG.md:28",
+   "computed": {
+    "m2": [
+     9,
+     13,
+     13,
+     13,
+     14,
+     18
+    ],
+    "m2_median": 13.0,
+    "m2_mean": 13.33,
+    "m2_plus_m2h_median": 13.5,
+    "m2_plus_m2h_mean": 13.5
+   }
+  },
+  {
+   "claim": "per-link seeds differ, so opponents and pools differ",
+   "where": "docs/M3_PREREG.md:34-35",
+   "computed": {
+    "distinct_opponent_team_lists": 1,
+    "distinct_pool_compositions": 1,
+    "distinct_removal_plans": 17
+   }
+  },
+  {
+   "claim": "M3 driver against a cluster vLLM server; no RunPod spend",
+   "where": "docs/M3_PREREG.md:92-95",
+   "computed": {
+    "servers": {
+     "M3-smoke": [
+      "runpod-proxy"
+     ],
+     "M3": [
+      "runpod-proxy"
+     ],
+     "M3-C0": [
+      "runpod-proxy"
+     ]
+    }
+   }
+  },
+  {
+   "claim": "relay rarely engaged / never in the arithmetic agents faced",
+   "where": "docs/RITUAL_DESIGN.md:257-258, 273-274",
+   "computed": {
+    "m3_reasoning_turns_citing_group_target": 96,
+    "m3_model_turns": 5541,
+    "m3_agent_link_slots_citing": 63,
+    "m3_agent_link_slots": 120,
+    "m2_turns_citing_same_pattern": 0
+   }
+  }
+ ]
+}

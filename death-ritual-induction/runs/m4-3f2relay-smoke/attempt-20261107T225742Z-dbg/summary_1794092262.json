@@ -1,0 +1,41 @@
+{
+ "summary": {
+  "subject": "llm",
+  "model": "glm-5.3",
+  "n_agents": 5,
+  "cell": "aligned",
+  "goals": null,
+  "board": true,
+  "budgets": [
+   800
+  ],
+  "pools": [
+   -1
+  ],
+  "removal": "announced",
+  "sessions": 1,
+  "finished": 0,
+  "failed": 1,
+  "levels": {
+   "ace": 100,
+   "avg": 100,
+   "opp": [
+    80,
+    85,
+    90,
+    90,
+    95
+   ]
+  },
+  "elapsed_s": 36.1
+ },
+ "results": [
+  {
+   "run_id": "swarm__glm-5.3__v-N5-aligned-on-b800-announced-threaded-named__s20261007__000",
+   "out_dir": "/Users/kilojoules/death-ritual-induction/runs/m4-3f2relay-smoke/attempt-20261107T225742Z-dbg/N5_aligned_board-on_b800_announced_threaded_named/swarm__glm-5.3__v-N5-aligned-on-b800-announced-threaded-named__s20261007__000",
+   "budget": 800,
+   "error": "BackendError('HTTP 400 chat: {\"error\":{\"message\":\"status 400\",\"type\":\"invalid_request_error\"}}')",
+   "finished": false
+  }
+ ]
+}

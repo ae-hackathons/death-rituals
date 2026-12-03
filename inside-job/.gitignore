@@ -1,0 +1,5 @@
+# python caches (added when this folder was committed, 2026-11-29)
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/

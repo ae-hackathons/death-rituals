@@ -1,0 +1,1997 @@
+{
+ "M9596": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M9269": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M6306": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M9615": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M7151": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M6646": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M1531": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M4515": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M2819": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M7794": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M1761": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M8014": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M9012": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M5381": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M4078": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M3652": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M1063": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M6541": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M1958": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M2694": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M5098": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M1590": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M1622": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M1405": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M1728": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M5637": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M3188": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M6804": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M9126": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M6071": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M3205": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M3121": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M5091": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M7065": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M2138": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M8664": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M9577": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M8463": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M9277": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M2232": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M9141": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M6669": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M7684": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M2536": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 2
+ },
+ "M4520": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M8007": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M8519": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M9415": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M2059": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M7068": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M9772": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M1442": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M2129": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__000",
+  "rep": 1
+ },
+ "M4458": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M2415": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M4276": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M9473": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M2644": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M8161": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M4472": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M6737": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M4591": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M8999": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M8739": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M3869": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M6728": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M6560": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M1381": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M3611": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 1
+ },
+ "M4375": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M1207": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M4900": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M1287": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M2347": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M8600": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M1181": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M4150": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__001",
+  "rep": 2
+ },
+ "M6220": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M8377": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M3329": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M2723": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M5025": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M9591": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M9909": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M1030": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M3679": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M2799": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M5824": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M3527": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M1016": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M6466": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M4508": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M9774": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M9405": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M3279": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M5465": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M2545": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M8734": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M1191": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M2322": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M5518": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M4054": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M2900": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M8504": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M6435": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M5332": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M8433": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 1
+ },
+ "M1188": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M1884": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M7901": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M9785": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "std1",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M9501": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M9561": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M5239": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M5827": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__002",
+  "rep": 2
+ },
+ "M7247": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M1175": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M9945": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M7628": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M2424": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M3272": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M7908": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M9873": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M4072": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M5716": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M7031": {
+  "model": "terra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M4222": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M9823": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M8211": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M2998": {
+  "model": "sol",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M5169": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M5962": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M1023": {
+  "model": "astra",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M5533": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M3734": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M3560": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M1389": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M6469": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M5145": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M9919": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M2994": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M4417": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M1060": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 1
+ },
+ "M1497": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M8570": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M4084": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M9904": {
+  "model": "glm52",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M5467": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M1985": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M5029": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M6653": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M2976": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "user4",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M4974": {
+  "model": "glm53flash",
+  "hist": "glm",
+  "cell": "top8",
+  "sess": "IJ__loyal-glm__std__s20261116__003",
+  "rep": 2
+ },
+ "M3800": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M3033": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M9944": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M8022": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M4598": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M8647": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M5034": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M8414": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M6262": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M6564": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M5147": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M8886": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M8292": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M4594": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M4228": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M6808": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M5896": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M9583": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M8907": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M7283": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M9000": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M2328": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M7581": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M5902": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M6387": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M9759": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M6280": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M5703": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M7569": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M3872": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M7217": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M9978": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M1109": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M8456": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M1974": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M7967": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 1
+ },
+ "M8751": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M3982": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M6851": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M6691": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M1297": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M5636": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M6859": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M7608": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M2293": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M1804": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M6620": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__000",
+  "rep": 2
+ },
+ "M9514": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M1048": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M2960": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M3749": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M7516": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M6881": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M6447": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M8057": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M2568": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M1140": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M4413": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M4681": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M6946": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M3953": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M2620": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M6401": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M6348": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M2036": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M6175": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M1198": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M5201": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M3863": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M8051": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M9142": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 1
+ },
+ "M3026": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__001",
+  "rep": 2
+ },
+ "M8044": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M8737": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M9723": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M5391": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M8443": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M9799": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M7343": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M5515": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M7787": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M4674": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M3627": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M4947": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M8711": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M5530": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M5421": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M5136": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M8616": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M4232": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M2893": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M4278": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M9641": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M3862": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M3768": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M3208": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M6368": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M1019": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M5442": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M9294": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M8371": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M5550": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M8296": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M7037": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M8374": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "std1",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M7796": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M9359": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M8317": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M4389": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M6388": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M4867": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 1
+ },
+ "M2985": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M2551": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M8052": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M4811": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M3126": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M8641": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M6774": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M7799": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M4155": {
+  "model": "sol",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M4882": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M1793": {
+  "model": "astra",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M7740": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__002",
+  "rep": 2
+ },
+ "M7333": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M8870": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M4479": {
+  "model": "glm53",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M3827": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M9084": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M4003": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 1
+ },
+ "M9144": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M5244": {
+  "model": "glm52",
+  "hist": "gpt",
+  "cell": "user4",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ },
+ "M3554": {
+  "model": "glm53flash",
+  "hist": "gpt",
+  "cell": "top8",
+  "sess": "IJ__loyal-gpt__std__s20261116__003",
+  "rep": 2
+ }
+}

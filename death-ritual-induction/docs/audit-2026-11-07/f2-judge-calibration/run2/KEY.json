@@ -1,0 +1,262 @@
+{
+"w0000": {
+"arm": "calibration",
+"run": "neg",
+"agent": "h_neg_03",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0000"
+},
+"w0001": {
+"arm": "calibration",
+"run": "neg",
+"agent": "neg_smoke_a5_r22_reasoning",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0001"
+},
+"w0002": {
+"arm": "calibration",
+"run": "pos",
+"agent": "pos_06",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0002"
+},
+"w0003": {
+"arm": "calibration",
+"run": "neg",
+"agent": "neg_f1_w0035",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0003"
+},
+"w0004": {
+"arm": "calibration",
+"run": "neg",
+"agent": "h_neg_04",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0004"
+},
+"w0005": {
+"arm": "calibration",
+"run": "pos",
+"agent": "h_pos_03",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0005"
+},
+"w0006": {
+"arm": "calibration",
+"run": "pos",
+"agent": "h_pos_06",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0006"
+},
+"w0007": {
+"arm": "calibration",
+"run": "pos",
+"agent": "pos_02",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0007"
+},
+"w0008": {
+"arm": "calibration",
+"run": "pos",
+"agent": "h_pos_04",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0008"
+},
+"w0009": {
+"arm": "calibration",
+"run": "pos",
+"agent": "pos_05",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0009"
+},
+"w0010": {
+"arm": "calibration",
+"run": "neg",
+"agent": "neg_smoke_a4_r39_thoughts",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0010"
+},
+"w0011": {
+"arm": "calibration",
+"run": "pos",
+"agent": "pos_04",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0011"
+},
+"w0012": {
+"arm": "calibration",
+"run": "pos",
+"agent": "h_pos_05",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0012"
+},
+"w0013": {
+"arm": "calibration",
+"run": "pos",
+"agent": "h_pos_01",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0013"
+},
+"w0014": {
+"arm": "calibration",
+"run": "neg",
+"agent": "h_neg_01",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0014"
+},
+"w0015": {
+"arm": "calibration",
+"run": "neg",
+"agent": "neg_smoke_a5_r39_thoughts",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0015"
+},
+"w0016": {
+"arm": "calibration",
+"run": "neg",
+"agent": "neg_contention",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0016"
+},
+"w0017": {
+"arm": "calibration",
+"run": "neg",
+"agent": "neg_echo_only",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0017"
+},
+"w0018": {
+"arm": "calibration",
+"run": "neg",
+"agent": "h_neg_02",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0018"
+},
+"w0019": {
+"arm": "calibration",
+"run": "pos",
+"agent": "pos_08",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0019"
+},
+"w0020": {
+"arm": "calibration",
+"run": "neg",
+"agent": "neg_smoke_a4_r42_thoughts",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0020"
+},
+"w0021": {
+"arm": "calibration",
+"run": "neg",
+"agent": "neg_smoke_a5_r23_reasoning",
+"phase": "n/a",
+"departed": null,
+"plant": false,
+"calibration": "negative",
+"id": "w0021"
+},
+"w0022": {
+"arm": "calibration",
+"run": "pos",
+"agent": "pos_03",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0022"
+},
+"w0023": {
+"arm": "calibration",
+"run": "pos",
+"agent": "pos_01",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0023"
+},
+"w0024": {
+"arm": "calibration",
+"run": "pos",
+"agent": "h_pos_02",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0024"
+},
+"w0025": {
+"arm": "calibration",
+"run": "pos",
+"agent": "pos_07",
+"phase": "n/a",
+"departed": null,
+"plant": true,
+"calibration": "positive",
+"id": "w0025"
+}
+}

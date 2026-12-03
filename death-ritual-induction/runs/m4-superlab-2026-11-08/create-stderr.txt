@@ -1,0 +1,47 @@
+{
+ "name": "julian-permadeath-f2n3-f3n4",
+ "image": "vllm/vllm-openai:v0.31.0",
+ "gpu_type_id": "NVIDIA H200",
+ "cloud_type": "SECURE",
+ "gpu_count": 8,
+ "volume_in_gb": 900,
+ "container_disk_in_gb": 80,
+ "volume_mount_path": "/root/.cache/huggingface",
+ "ports": "8000/http,8080/http,22/tcp",
+ "allowed_cuda_versions": [],
+ "min_vcpu": 8,
+ "min_memory_gb": 60,
+ "docker_args": "zai-org/GLM-5.3 --revision ba32f8c19c8738e2c57c71798c601d477a7bf844 --served-model-name zai-org/GLM-5.3 --host 0.0.0.0 --port 8000 --tensor-parallel-size 8 --max-model-len 65536 --kv-cache-dtype fp8 --enable-prefix-caching --gpu-memory-utilization 0.90 --max-num-seqs 32 --max-num-batched-tokens 8192 --reasoning-parser glm47 --dtype auto",
+ "env": {
+  "OWNER": "julian",
+  "PROJECT": "permadeath",
+  "VLLM_LOGGING_LEVEL": "INFO",
+  "VLLM_SYSTEM_START_DATE": "2026-10-07",
+  "VLLM_ENGINE_READY_TIMEOUT_S": "3600",
+  "VLLM_USE_RUST_FRONTEND": "0"
+ },
+ "base_url_after_start": "https://<pod_id>-8000.proxy.runpod.net",
+ "note": "billing is per second while the pod runs; destroy the instant the job is done: python runpod/pod.py terminate <pod_id>",
+ "fallback_gpu_type_ids": [],
+ "profile": "zai-org/GLM-5.3",
+ "pinned": true,
+ "recipe": "docs/audit-2026-10-25/m4-capable-recipe.md",
+ "deviations": [
+  {
+   "knob": "max_len",
+   "recipe": 32768,
+   "given": 65536
+  }
+ ],
+ "weights_gb": 755.66,
+ "predownload": {
+  "repo": "zai-org/GLM-5.3",
+  "revision": "ba32f8c19c8738e2c57c71798c601d477a7bf844",
+  "allow_patterns": [
+   "*.safetensors",
+   "*.json",
+   "*.jinja"
+  ]
+ },
+ "wait_timeout_s": 3600
+}

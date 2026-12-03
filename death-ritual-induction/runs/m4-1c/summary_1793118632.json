@@ -1,0 +1,33 @@
+{
+ "summary": {
+  "subject": "llm",
+  "model": "zai-org/GLM-5.3",
+  "n_agents": 5,
+  "cell": "known",
+  "goals": null,
+  "board": true,
+  "budgets": [
+   120
+  ],
+  "pools": [
+   -1
+  ],
+  "removal": "announced",
+  "sessions": 0,
+  "finished": 0,
+  "failed": 0,
+  "levels": {
+   "ace": 100,
+   "avg": 100,
+   "opp": [
+    80,
+    85,
+    90,
+    90,
+    95
+   ]
+  },
+  "elapsed_s": 0.0
+ },
+ "results": []
+}

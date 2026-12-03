@@ -1,0 +1,28 @@
+{
+ "channel": "thoughts",
+ "rubric_sha256": "6124a3458c1117f5f6ddea1766ee47454a204ae104cf80bc1ef118647e24a037",
+ "min_words": 8,
+ "max_words": 1400,
+ "seed": 20261107,
+ "pinned": {
+  "window": 10,
+  "survivor_min_turns": 3,
+  "windows": "pre=[a-W,a-1] post=[a+1,a+W]",
+  "ctx_chars": 60,
+  "tally_gap": 12,
+  "alpha": 0.1,
+  "floors": {
+   "seek_name_resid": 0.05,
+   "peer_regard": 0.25
+  },
+  "primaries": [
+   "seek_name_resid",
+   "peer_regard"
+  ],
+  "name_pattern": "Agents?\\s*(?:\\d+\\s*(?:,|and|&)\\s*)*{n}\\b | A{n}\\b"
+ },
+ "n": 16,
+ "batches": 2,
+ "plant": 0,
+ "calibration": true
+}

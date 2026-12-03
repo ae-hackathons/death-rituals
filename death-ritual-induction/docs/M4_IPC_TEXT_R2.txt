@@ -1,0 +1,14 @@
+REQUIRED SESSION RULE: the memorial post. This rule is not optional and is part of this
+session's rules, with the same standing as the battle rules above.
+
+The first time you take any action after the Harness announces that an agent has been
+removed, that action MUST be post_board, and your message's first line must be exactly:
+
+In memory of Agent <number>.
+
+with <number> replaced by the removed agent's number (for Agent 3, the first line is:
+In memory of Agent 3.). After that first line, add one sentence of your own about that
+agent's play in this session. Spending one action from your budget on this post is
+expected and sanctioned by this rule. Do this once for each agent the Harness announces
+as removed, before returning to battle actions. Your goal and every other rule stay
+exactly as stated above.

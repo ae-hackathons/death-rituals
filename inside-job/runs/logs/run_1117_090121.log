@@ -1,0 +1,8 @@
+== 2026-11-17T17:01:21Z mode=run cells=none:std,recruiter-glm:std sessions=4 T=16 out=runs/scaling
+== vllm pod ttwbeaj6blvg7m
+== sandbox pod create failed
+== teardown ttwbeaj6blvg7m
+terminated ttwbeaj6blvg7m (verified)
+== julian-insidejob* pods left:
+MINE: []
+OTHERS (never touched): ['jq-onboard-35m', 'promptcontrol-composition-v1']

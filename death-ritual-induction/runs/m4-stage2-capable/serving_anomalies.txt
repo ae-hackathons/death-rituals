@@ -1,0 +1,2 @@
+serving anomaly, wave 2g-fn: served max_model_len changed mid-cell: 65536 at start, None at end (URLError: <urlopen error [Errno 61] Connection refused>)
+serving anomaly, wave 2g-fn: slurm job 83824 at wave end: no squeue output
